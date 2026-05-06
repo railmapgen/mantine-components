@@ -6,6 +6,7 @@
         "allowSyntheticDefaultImports": true
     },
     "include": [
-        "vite.config.mts"
+        "vite.config.mts",
+        "tsdown.config.ts"
     ]
 }
