@@ -6,7 +6,7 @@ export default defineConfig({
     css: {
         transformer: 'postcss',
         modules: {
-            generateScopedName: 'rm-[hash:base64:8]',
+            generateScopedName: 'rm_[hash:base64:8]',
         },
     },
 });
