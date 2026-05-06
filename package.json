@@ -76,7 +76,7 @@
         ".": {
             "import": "./dist/index.mjs"
         },
-        "./styles.css": "./dist/index.css",
+        "./styles.css": "./dist/style.css",
         "./utils": {
             "import": "./dist/utils/index.mjs"
         }
