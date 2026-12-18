@@ -23,7 +23,7 @@
         "@eslint/js": "^9.39.4",
         "@mantine/core": "^9.1.1",
         "@mantine/hooks": "^9.1.1",
-        "@railmapgen/rmg-runtime": "^13.1.0",
+        "@railmapgen/rmg-runtime": "^13.3.0",
         "@storybook/addon-docs": "^10.3.6",
         "@storybook/react": "^10.3.6",
         "@storybook/react-vite": "^10.3.6",
